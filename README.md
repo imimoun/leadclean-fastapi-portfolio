@@ -13,7 +13,7 @@ I created this project to:
 - show my skills to recruiters.
 
 ## Live Deployment
-Available on [https://leadclean-fastapi-portfolio.onrender.com/](https://leadclean-fastapi-portfolio.onrender.com/)<br/>
+Available on [https://leadclean-fastapi-portfolio.onrender.com/docs](https://leadclean-fastapi-portfolio.onrender.com/docs)<br/>
 > **Server Hosting:** Hosted and running 24/7 on [**render.com**](https://render.com/).
 
 ## Getting Started (Local Development)
