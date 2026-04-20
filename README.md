@@ -1,4 +1,5 @@
-![Python Badge](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-informational)
+![Python Badge](https://img.shields.io/badge/Python-3.11-informational)
+![FastAPI Version](https://img.shields.io/badge/fastapi-0.136.0-05998b?logo=fastapi&logoColor=white)
 
 # Leadclean FastAPI Portfolio
 A FastAPI tool to automate, and clean marketing contact lists.<br />
@@ -12,7 +13,8 @@ I created this project to:
 - show my skills to recruiters.
 
 ## Live Deployment
-- **Server Hosting:** Hosted and running 24/7 on [**render.com**](https://render.com/).
+Available on [https://leadclean-fastapi-portfolio.onrender.com/](https://leadclean-fastapi-portfolio.onrender.com/)<br/>
+> **Server Hosting:** Hosted and running 24/7 on [**render.com**](https://render.com/).
 
 ## Getting Started (Local Development)
 ### Prerequisites
